@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How ping! referrals work</title>
+<meta name="description" content="How ping! ring owners earn 10% when someone gets their own ring through their link, and exactly how each sale is credited.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* Layout: one reading column, 62ch, numbered ways-to-earn as the spine. */
+:root{
+  --bg:#f6f8f6; --surface:#ffffff; --ink:#101513; --muted:#56615c; --line:#dde4df;
+  --accent:#0b8f5a; --accent-soft:#e3f4ec;
+  --display:"Figtree",ui-sans-serif,system-ui,"Segoe UI",Roboto,sans-serif;
+  --body:"Figtree",ui-sans-serif,system-ui,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0b0f0d; --surface:#131917; --ink:#eef3f0; --muted:#9aa8a1; --line:#25302b;
+    --accent:#3ddc97; --accent-soft:#12261d; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0b0f0d; --surface:#131917; --ink:#eef3f0; --muted:#9aa8a1; --line:#25302b;
+  --accent:#3ddc97; --accent-soft:#12261d; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
+main{max-width:62ch;margin:0 auto;padding:48px 20px 72px;display:flex;flex-direction:column;gap:40px}
+header{display:flex;flex-direction:column;gap:14px}
+.brand{font:800 20px/1 var(--display);letter-spacing:-.01em}
+.brand span{color:var(--accent)}
+h1{font:800 clamp(30px,6vw,42px)/1.1 var(--display);letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font:600 22px/1.25 var(--display);letter-spacing:-.01em;margin:0;text-wrap:balance}
+h3{font:600 17px/1.35 var(--display);margin:0}
+p{margin:0}
+.lede{font-size:19px;color:var(--muted)}
+section{display:flex;flex-direction:column;gap:14px}
+.summary{background:var(--accent-soft);border-radius:14px;padding:20px 22px;font-size:18px}
+.summary strong{color:var(--accent)}
+ol.ways{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px;counter-reset:way}
+ol.ways>li{counter-increment:way;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 22px 20px 66px;position:relative;display:flex;flex-direction:column;gap:8px}
+ol.ways>li::before{content:counter(way);position:absolute;left:20px;top:20px;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--bg);font:800 15px/30px var(--display);text-align:center}
+ol.ways p{color:var(--muted)}
+figure{margin:6px 0 0;display:flex;flex-direction:column;gap:8px}
+figure img{max-width:100%;height:auto;border-radius:10px;display:block}
+figcaption{font-size:14px;color:var(--muted)}
+code{font:500 15px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--accent-soft);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}
+.table{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font:600 14px/1.3 var(--display);color:var(--muted)}
+td:last-child,th:last-child{text-align:right}
+td strong{color:var(--accent)}
+.note{color:var(--muted);font-size:15px}
+footer{border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand">ping<span>!</span></div>
+  <h1>How ping! referrals work</h1>
+  <p class="lede">When someone gets their own ring because of you, you get credit for it. Here is exactly how we know it was you.</p>
+</header>
+
+<div class="summary">You earn <strong>10% of every ring order</strong> that starts from your ping! link. You do not need a code. The link is already tied to you.</div>
+
+<section>
+  <h2>Three ways a sale gets credited to you</h2>
+  <ol class="ways">
+    <li>
+      <h3>Tap your ring</h3>
+      <p>After you ping someone, the last screen on their phone says "Want your own ping! ring? Learn more". That link carries your account. If they tap it and buy, the order is yours.</p>
+      <figure>
+        <img src="data:image/png;base64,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" alt="The line at the bottom of the screen after a ping: Want your own ping! ring? Learn more" width="343" height="64">
+        <figcaption>What the person you pinged sees at the bottom of their screen.</figcaption>
+      </figure>
+      <p class="note">This is rolling out now: Android phones first, iPhones with the next ping! app update. Until it reaches you, your personal link (number 3) is the sure way to get credit.</p>
+    </li>
+    <li>
+      <h3>Share your ping! profile</h3>
+      <p>Your profile page has the same link ("want to start pinging? buy yours today!"). Anyone who opens your profile and buys through it is credited to you. This is rolling out together with the ring tap.</p>
+    </li>
+    <li>
+      <h3>Send your personal link</h3>
+      <p>Every ring owner has a personal link that goes straight to the ring. Text it, email it, or post it. It works today, on any phone. We will send you yours. Reply to any email from us if you do not have it yet.</p>
+    </li>
+  </ol>
+</section>
+
+<section>
+  <h2>What you earn</h2>
+  <p>10% of what the buyer paid, shipping included. A few examples:</p>
+  <div class="table">
+  <table>
+    <thead><tr><th>The buyer paid</th><th>You earn</th></tr></thead>
+    <tbody>
+      <tr><td>$200.00 for one ring</td><td><strong>$20.00</strong></td></tr>
+      <tr><td>$400.00 for two rings</td><td><strong>$40.00</strong></td></tr>
+      <tr><td>$200.00, then refunded in full</td><td>$0.00</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>If an order is cancelled or refunded, it does not earn. If part of an order is refunded, you earn 10% of what the buyer ended up paying.</p>
+</section>
+
+<section>
+  <h2>How we know it was you</h2>
+  <p>Your link has your ping! account built into it. When someone opens it, the store remembers which ring owner sent them, and that stays with their cart through checkout. The finished order is saved with your account next to it.</p>
+  <p>We see three things for every ring owner: how many people opened your link, who bought, and what you are owed.</p>
+</section>
+
+<section>
+  <h2>When a sale is not credited to you</h2>
+  <ul>
+    <li>The person buys later without using your link, for example by searching for ping! on their own.</li>
+    <li>The person opens your link, then clicks a different ping! link or an ad before buying. The last link they used is the one that counts.</li>
+    <li>The person opens your link on one device and buys on another.</li>
+  </ul>
+  <p>If you are sure a friend bought because of you and it is not showing, tell us their name and roughly when they ordered. We will check.</p>
+</section>
+
+<section>
+  <h2>Getting paid</h2>
+  <p>We keep a running total for you. When you have earnings, we email you and arrange payment with you directly.</p>
+</section>
+
+<footer>Questions? Reply to any email from the ping! team and a person will answer.</footer>
+</main>
+</body>
+</html>
